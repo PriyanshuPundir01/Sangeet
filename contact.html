@@ -34,7 +34,7 @@
                 <li><a href="./index.html">Home</a></li>
                 <li><a href="./music.html">Music</a></li>
                 <li><a href="./video.html">Videos</a></li>
-                <li><a href="#"class ="active">Contact Us</a></li>
+                <li><a href="#" class="active">Contact Us</a></li>
               </ul>
             </nav>
           </div>
@@ -63,19 +63,18 @@
 
         <div class="form-container">
             <h2>Send Us a Message</h2>
-            <form action="https://formsubmit.co/priyanshupundir36@gmail.com" method="POST">
+            <form id="contactForm" action="https://formsubmit.co/priyanshupundir36@gmail.com" method="POST">
                 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
                 <input type="hidden" name="_captcha" value="false">
                 <input type="hidden" name="_subject" value="New Contact Message from Sangeet!">
                 <input type="text" name="name" placeholder="Your Name" required maxlength="80" autocomplete="name">
                 <input type="email" name="email" placeholder="Your Email" required maxlength="100" autocomplete="email">
-                <input type="tel" name="phone" placeholder="Your Phone Number" maxlength="20" autocomplete="tel">
+                <input type="tel" name="phone" placeholder="Your Phone Number" maxlength="20" pattern="[0-9+\-\s()]{7,20}" autocomplete="tel">
                 <textarea name="message" placeholder="Your Message" required maxlength="3000"></textarea>
                 <button type="submit">Submit</button>
             </form>
         </div>
         <div>
-       
        <iframe 
            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d881.574892352741!2d78.1149105696057!3d30.278553698425437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390927003079ff43%3A0x96491d8aa7f8a066!2sBhagwan%20Singh%20Complex!5e1!3m2!1sen!2sin!4v1750755804938!5m2!1sen!2sin" 
            width="600" height="450" 
@@ -88,5 +87,26 @@
     <footer>
         <p>© 2025 Sangeet - "Your Melodious Companion" | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
     </footer>
+    <script>
+      (function () {
+        const form = document.getElementById('contactForm');
+        if (!form) return;
+        let isSubmitting = false;
+        form.addEventListener('submit', function (e) {
+          if (isSubmitting) {
+            e.preventDefault();
+            return;
+          }
+          const fields = form.querySelectorAll('input[type="text"], input[type="email"], input[type="tel"], textarea');
+          fields.forEach(function (field) {
+            if (field.name !== '_honey') {
+              field.value = field.value.replace(/[<>]/g, '').trim();
+            }
+          });
+          isSubmitting = true;
+          setTimeout(function () { isSubmitting = false; }, 5000);
+        });
+      })();
+    </script>
 </body>
 </html>

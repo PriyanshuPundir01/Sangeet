@@ -73,7 +73,6 @@ main {
   overflow: hidden;
 }
 
-/* Live Animated Background Motion (Ken Burns & Cinematic Pan) */
 .container::before {
   content: "";
   position: absolute;
@@ -90,7 +89,6 @@ main {
   will-change: transform;
 }
 
-/* Atmospheric Vignette & Contrast Overlay */
 .container::after {
   content: "";
   position: absolute;
@@ -170,11 +168,6 @@ main {
   margin-bottom: 20px;
 }
 
-#pp {
-  color: #000000;
-  font-size: 1.3rem;
-}
-
 .shakti {
   display: flex;
   flex-direction: row;
@@ -205,10 +198,6 @@ main {
   margin-right: 50px;
   font-family: "Urbanist", sans-serif;
   font-size: 1.3rem;
-}
-
-#sk {
-  color: #ab1e1e;
 }
 
 .videos {
@@ -335,9 +324,6 @@ footer p a:hover {
 
 
 
-/* =========================================
-   RESPONSIVE DESIGN (TABLET & MOBILE)
-   ========================================= */
 @media (max-width: 860px) {
   .shakti {
     flex-direction: column;

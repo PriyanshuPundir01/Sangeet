@@ -16,7 +16,6 @@ html {
   overflow-x: hidden;
 }
 
-/* Header & Nav */
 .logo {
   position: absolute;
   top: 10px;
@@ -69,7 +68,6 @@ html {
   text-shadow: 0 0 15px rgba(255, 51, 68, 0.5);
 }
 
-/* Search Group */
 .search-group {
   display: flex;
   align-items: center;
@@ -140,10 +138,9 @@ html {
   transform: scale(1.04);
 }
 
-/* Main Content & Title */
 main {
   padding-top: 110px;
-  padding-bottom: 130px; /* Space for sticky bottom player */
+  padding-bottom: 130px;
   min-height: calc(100vh - 120px);
 }
 
@@ -169,7 +166,6 @@ main {
   letter-spacing: 0.5px;
 }
 
-/* Grid Layout */
 .grid-container {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -223,7 +219,6 @@ main {
   filter: brightness(0.85);
 }
 
-/* Play Hover Overlay */
 .play-overlay {
   position: absolute;
   top: 0;
@@ -264,7 +259,6 @@ main {
   transform: scale(1.1);
 }
 
-/* Playing Equalizer Indicator on Card */
 .playing-indicator {
   position: absolute;
   top: 12px;
@@ -300,7 +294,6 @@ main {
   100% { height: 100%; }
 }
 
-/* Album Card Caption */
 .album-name {
   position: absolute;
   bottom: 0;
@@ -320,9 +313,6 @@ main {
   z-index: 3;
 }
 
-/* =========================================
-   BOTTOM PERSISTENT AUDIO PLAYER
-   ========================================= */
 .bottom-player {
   position: fixed;
   bottom: 0;
@@ -354,7 +344,6 @@ main {
   gap: 20px;
 }
 
-/* Track Info (Left) */
 .player-track-info {
   display: flex;
   align-items: center;
@@ -420,7 +409,6 @@ main {
   text-overflow: ellipsis;
 }
 
-/* Center Controls & Progress */
 .player-controls-container {
   display: flex;
   flex-direction: column;
@@ -482,7 +470,6 @@ main {
   font-size: 28px;
 }
 
-/* Progress Bar */
 .player-progress-bar {
   display: flex;
   align-items: center;
@@ -551,7 +538,6 @@ main {
   z-index: 1;
 }
 
-/* Right Extra Controls */
 .player-extra-controls {
   display: flex;
   align-items: center;
@@ -592,9 +578,6 @@ main {
   color: #aaa;
 }
 
-/* =========================================
-   FULLSCREEN / EXPANDED NOW PLAYING MODAL
-   ========================================= */
 .now-playing-modal {
   position: fixed;
   top: 0;
@@ -723,7 +706,6 @@ main {
   color: #999;
 }
 
-/* Audio Visualizer Waves */
 .visualizer-waves {
   display: flex;
   align-items: center;
@@ -804,7 +786,6 @@ main {
   font-size: 34px;
 }
 
-/* Footer */
 footer {
   text-align: center;
   padding: 24px 20px;
@@ -827,9 +808,6 @@ footer p a:hover {
   text-decoration: underline;
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-   ========================================= */
 @media (max-width: 900px) {
   .grid-container {
     grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
